@@ -1,0 +1,59 @@
+{
+  "name": "HealthRecord",
+  "type": "object",
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": [
+        "blood_pressure",
+        "sugar",
+        "weight",
+        "symptom_check",
+        "image_analysis"
+      ],
+      "description": "Type of health record"
+    },
+    "systolic": {
+      "type": "number",
+      "description": "Systolic BP reading"
+    },
+    "diastolic": {
+      "type": "number",
+      "description": "Diastolic BP reading"
+    },
+    "sugar_level": {
+      "type": "number",
+      "description": "Blood sugar level mg/dL"
+    },
+    "weight": {
+      "type": "number",
+      "description": "Weight in kg"
+    },
+    "height": {
+      "type": "number",
+      "description": "Height in cm"
+    },
+    "symptoms": {
+      "type": "string",
+      "description": "Symptoms text"
+    },
+    "diagnosis": {
+      "type": "string",
+      "description": "AI diagnosis result"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Uploaded image URL"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "recorded_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "type"
+  ]
+}

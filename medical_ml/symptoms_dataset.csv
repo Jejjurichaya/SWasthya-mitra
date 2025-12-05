@@ -1,0 +1,288 @@
+﻿,,symptoms,causes,disease,medicine
+,,"Fever, Cough",Viral Infection,Common Cold,"Ibuprofen, Rest"
+,,"Headache, Fatigue",Stress,Migraine,Sumatriptan
+,,Shortness of breath,Pollution,Asthma,Albuterol Inhaler
+,,"Nausea, Vomiting",Food Poisoning,Gastroenteritis,Oral Rehydration
+,,Sore Throat,Bacterial Infection,Strep Throat,Penicillin
+,,"Joint Pain, Fatigue",Rheumatoid Arthritis,Arthritis,NSAIDs
+,,"Chest Pain, Dizziness",High Blood Pressure,Hypertension,Amlodipine
+,,"Itching, Redness",Allergies,Allergic Reaction,Antihistamine
+,,"Abdominal Pain, Bloating",Poor Diet,Indigestion,Antacids
+,,"Fatigue, Sadness",Depression,Major Depressive,Sertraline
+,,,,,
+,,"Fever, Muscle Aches",Viral Infection,Influenza,Acetaminophen
+,,"Cough, Sneezing",Cold Weather,Common Cold,"Honey, Rest"
+,,"Nausea, Dizziness",Motion Sickness,Motion Sickness,Dimenhydrinate
+,,Shortness of breath,Smoking,Chronic Bronchitis,Inhalers
+,,"Headache, Blurred Vision",Migraine Triggers,Migraine,Beta-blockers
+,,"Stomach Pain, Diarrhea",Spicy Food,Gastritis,"Antacids, Rest"
+,,"Joint Pain, Swelling",Autoimmune Response,Rheumatoid Arthritis,NSAIDs
+,,"Fever, Sore Throat",Viral Infection,Tonsillitis,"Fluids, Rest"
+,,"Back Pain, Numbness",Herniated Disc,Sciatica,Pain Relievers
+,,"Nausea, Vomiting",Pregnancy,Morning Sickness,"Ginger, Vitamin B6"
+,,"Fatigue, Weakness",Anemia,Iron Deficiency,Iron Supplements
+,,"Anxiety, Rapid Heartbeat",Stress,Panic Disorder,Cognitive Therapy
+,,Shortness of breath,Obesity,Sleep Apnea,CPAP Machine
+,,"Skin Rash, Itching",Allergies,Dermatitis,Topical Steroids
+,,"Cough, Fever",Viral Infection,Respiratory infection,"Antivirals, Rest"
+,,,,,
+,,"Joint Pain, Fatigue",Osteoarthritis,Arthritis,Pain Relievers
+,,"Dizziness, Fatigue",Dehydration,Heat Exhaustion,"Hydration, Rest"
+,,"Headache, Sensitivity",Tension,Tension Headache,"Relaxation, NSAIDs"
+,,"Abdominal Pain, Bloating O",vereating            ,Indigestion,Antacids
+,,"Nausea, Cramps",Menstrual Cycle,Menstrual Cramps,Pain Relievers
+,,"Chest Pain, Shortness of breath",Heart Disease,Coronary ArteryDisease,Nitroglycerin
+,,,,,
+,,"Fatigue, Difficulty breathing",Hypothyroidism,Thyroid Disorder,Levothyroxine
+,,,,,
+,,"Fever, Chills",Infection,Pneumonia,"Antibiotics, Rest"
+,,"Cough, Shortness of breath",COVID-19 Exposure,COVID-19,"Isolation, Fluids"
+,,"Itching, Redness",Allergies,Allergic Reaction,Antihistamine
+,,"Muscle Pain, Fatigue",Overexertion,Muscle Strain,"Rest, Pain Relievers"
+,,"Nausea, Vomiting",Food Poisoning,Gastroenteritis,Oral Rehydration
+,,"Headache, Blurred Vision",Eye Strain,Vision Fatigue,"Rest, Eye Exercises"
+,,"Stomach Pain, Diarrhea",Food Poisoning,Gastroenteritis,"Fluids, Bland Diet"
+,,"Back Pain, Numbness",Sciatica,Herniated Disc,"Pain Relievers, PT"
+,,"Fever, Sore Throat",Viral Infection,Tonsillitis,"Fluids, Rest"
+,,"Fatigue, Weakness",Chronic Fatigue Syndrome,Chronic Fatigue Syndrome,"Rest, Lifestyle"
+,,,,,
+,,"Anxiety, Palpitations",Stress,Anxiety Disorder,"Therapy, Medication"
+,,"Chest Pain, Shortness of breath",Physical Exertion,Muscle Overuse,"Rest, Stretching"
+,,,,,
+,,"Joint Pain, Swelling",Rheumatoid Arthritis,Arthritis,NSAIDs
+,,"Nausea, Dizziness",Motion Sickness,Motion Sickness,Dimenhydrinate
+,,"Fever, Cough",Viral Infection,Common Cold,"Ibuprofen, Rest"
+,,"Headache, Fatigue",Stress,Migraine,Sumatriptan
+,,Shortness of breath,Pollution,Asthma,Albuterol Inhaler
+,,"Nausea, Vomiting",Food Poisoning,Gastroenteritis,Oral Rehydration
+,,Sore Throat,Bacterial Infection,Strep Throat,Penicillin
+,,"Joint Pain, Fatigue",Rheumatoid Arthriti,s  Arthritis,NSAIDs
+,,"Chest Pain, Dizziness",High Blood Pressure,Hypertension,Amlodipine
+,,"Itching, Redness",Allergies,Allergic Reaction,Antihistamine
+,,"Abdominal Pain, Bloating",Poor Diet,Indigestion,Antacids
+,,"Fatigue, Sadness",Depression,Major Depressive Disorder, Sertraline
+,,,,,
+,,"Chest Pain, Shortness of breath",Physical Exertion,Muscle Overuse,"Rest, Stretching"
+,,,,,
+,,"Joint Pain, Swelling",Rheumatoid Arthritis,Arthritis,NSAIDs
+,,"Nausea, Dizziness",Motion Sickness,Motion Sickness,Dimenhydrinate
+,,"Fatigue, Weakness",Chronic Fatigue Syndrome,Chronic Fatigue Syndrome,"Rest, Lifestyle"
+,,,,,
+,,"Fever, Chills",Infection,Pneumonia,"Antibiotics, Rest"
+,,"Cough, Shortness of breat",h  COVID-19 Exposure,COVID-19,"Isolation, Fluids"
+,,"Itching, Redness",Allergies,Allergic Reacti,on   Antihistamine
+,,"Muscle Pain, Fatigue",Overexertion,Muscle Strain,"Rest, Pain Relievers"
+,,"Nausea, Vomiting",Food Poisoning,Gastroenteritis,Oral Rehydration
+,,"Headache, Blurred Vision",Eye Strain,Vision Fatigue,"Rest, Eye Exercises"
+,,"Stomach Pain, Diarrhea",Food Poisoning,Gastroenteritis,"Fluids, Bland Diet"
+,,"Back Pain, Numbness",Sciatica,Herniated Disc,"Pain Relievers, PT"
+,,"Fever, Sore Throat",Viral Infection,Tonsillitis,"Fluids, Rest"
+,,"Fatigue, Weakness",Chronic Fatigue Syndrome,Chronic Fatigue Syndrome,"Rest, Lifestyle"
+,,,,,
+,,"Anxiety, Palpitations",Stress,Anxiety Disorder," Therapy, Medication"
+,,"Chest Pain, Shortness",Physical Exertion,Muscle Overuse,"Rest, Stretching"
+,,of breath,,,
+,,"Joint Pain, Swelling",Rheumatoid Arthritis,Arthritis,NSAIDs
+,,"Nausea, Dizziness",Motion Sickness,Motion Sickness,Dimenhydrinate
+,,"Fatigue, Weakness",Chronic Fatigue Syndrome,Chronic Fatigue,"Rest, Lifestyle"
+,,,,Syndrome,
+,,"Fever, Chills",Infection,Pneumonia,"Antibiotics, Rest"
+,,"Cough, Shortness of breat",h  COVID-19 Exposure,COVID-19,"Isolation, Fluids"
+,,"Itching, Redness",Allergies,Allergic Reacti,on   Antihistamine
+,,"Muscle Pain, Fatigue",Overexertion,Muscle Strain,"Rest, Pain Relievers"
+,,"Nausea, Vomiting",Food Poisoning,Gastroenteritis,Oral Rehydration
+,,"Headache, Blurred Vision",Eye Strain,Vision Fatigue,"Rest, Eye Exercises"
+,,"Stomach Pain, Diarrhea",Food Poisoning,Gastroenteritis,"Fluids, Bland Diet"
+,,"Back Pain, Numbness",Sciatica,Herniated Disc,"Pain Relievers, PT"
+,,"Fever, Sore Throat",Viral Infection,Tonsillitis,"Fluids, Rest"
+,,"Fatigue, Weakness",Chronic Fatigue Syndrome,Chronic Fatigue Syndrome,"Rest, Lifestyle"
+,,,,,
+,,"Anxiety, Palpitations",Stress,Anxiety Disorder," Therapy, Medication"
+,,"Chest Pain, Shortness of breath",Physical Exertion,Muscle Overuse,"Rest, Stretching"
+,,,,,
+,,"Joint Pain, Swelling",Rheumatoid Arthritis, Arthritis,NSAIDs
+,,"Nausea, Dizziness",Motion Sickness,Motion Sickness,Dimenhydrinate
+,,"Fatigue, Weakness",Chronic Fatigue Syndrome,Chronic Fatigue Syndrome,"Rest, Lifestyle"
+,,,,,
+,,"Abdominal Pain, Bloating",Overeating,Indigestion,Antacids
+,,"Fatigue, Weakness",Anemia,Iron Deficiency,Iron Supplements
+,," Anxiety, Rapid Heartbeat",Stress,Panic Disorder,Cognitive Therapy
+,,Shortness of breath,Obesity,Sleep Apnea,CPAP Machine
+,," Skin Rash, Itching",Allergies,Dermatitis,Topical Steroids
+,,"Cough, Fever",Viral Infection,RespiratoryInfection,"Antivirals, Rest"
+,,,,,
+,,"Joint Pain, Fatigue",Osteoarthritis,Arthritis,Pain Relievers
+,,"Dizziness, Fatigue",Dehydration,Heat Exhaustion," Hydration, Rest"
+,,"Headache, Sensitivity",Tension,Tension Headache,"Relaxation, NSAIDs"
+,,"Abdominal Pain, Bloating",Overeating,Indigestion,Antacids
+,,"Nausea, Cramps",Menstrual Cycle,Menstrual Cramps, Pain Relievers
+,,"Chest Pain, Shortness of breath",Heart Disease,Coronary Artery,"  Nitroglycerin,Aspirin"
+,,,,,
+,,"Fatigue, Difficulty breathing",Hypothyroidism,Thyroid Disorder,  Levothyroxine
+,,,,,
+,,"Fever, Chills",Infection,Pneumonia,"Antibiotics, Rest"
+,,"Cough, Shortness of brea",th  COVID-19 Exposure,COVID-19,"Isolation, Fluids"
+,,"e Itching, Redness",Allergies,Allergic Reaction, Antihistamine
+,,"Muscle Pain, Fatigue",Overexertion,Muscle Strain,"Rest, Pain Relievers"
+,," Nausea, Vomiting",Food Poisoning,Gastroenteritis,  Oral Rehydration
+,,"Headache, Blurred Vision",Eye Strain,Vision Fatigue,"Rest, Eye Exercises"
+,,"Stomach Pain, Diarrhea",Food Poisoning,Gastroenteritis,"  Fluids, Bland Diet"
+,," Back Pain, Numbness",Sciatica,Herniated Disc,"Pain Relievers, PT"
+,,"Fever, Sore Throat",Viral Infection,Tonsillitis,"Fluids, Rest"
+,," Fatigue, Weakness",Chronic Fatigue Syndrome,Chronic Fatigue Syndrome,"  Rest, Lifestyle"
+,,,,,
+,," Anxiety, Palpitations",Stress,Anxiety Disorder,"Therapy, Medication"
+,,"Chest Pain, Shortness",Physical Exertion,Muscle Overuse,"Rest, Stretching"
+,,of breath,,,
+,,"e Joint Pain, Swelling",Rheumatoid Arthrit,is  Arthritis,NSAIDs
+,,"Nausea, Dizziness",Motion Sickness,Motion Sickness, Dimenhydrinate
+,,"e Fatigue, Weakness",Chronic Fatigue,Chronic Fatigue,"Rest, Lifestyle"
+,,,Syndrome,Syndrome,
+,,"Fever, Chills",Infection,Pneumonia,"Antibiotics, Rest"
+,,"e Cough, Shortness of brea",th  COVID-19 Exposure,COVID-19,"Isolation, Fluids"
+,,"e Itching, Redness",Allergies,Allergic Reaction, Antihistamine
+,,"Muscle Pain, Fatigue",Overexertion,Muscle Strain,"Rest, Pain Relievers"
+,,"e Nausea, Vomiting",Food Poisoning,Gastroenteritis,Oral Rehydration
+,,"Headache, Blurred Vision",Eye Strain,Vision Fatigue,"Rest, Eye Exercises"
+,,"Stomach Pain, Diarrhea",Food Poisoning,Gastroenteritis,"Fluids, Bland Diet"
+,,"e Back Pain, Numbness",Sciatica,Herniated Disc,"Pain Relievers, PT"
+,,"Fever, Sore Throat",Viral Infection,Tonsillitis,"Fluids, Rest"
+,,"e Fatigue, Weakness",Chronic Fatigue,Chronic Fatigue,"Rest, Lifestyle"
+,,,Syndrome,Syndrome,
+,,"e Anxiety, Palpitations",Stress,Anxiety Disorder,"Therapy, Medication"
+,,"Chest Pain, Shortness",Physical Exertion,Muscle Overuse,"Rest, Stretching"
+,,of breath,,,
+,,"e Joint Pain, Swelling",Rheumatoid Arthritis, Arthritis,NSAIDs
+,,"Nausea, Dizziness",Motion Sickness,Motion Sickness, Dimenhydrinate
+,,"e Fatigue, Weakness",Chronic Fatigue Syndrome,Chronic Fatigue Syndrome," Rest, Lifestyle"
+,,,,,
+,,"Fever, Chills",Infection,Pneumonia,"Antibiotics, Rest"
+,,"Sore Throat, Cough",Bacterial Infection,Strep Throat,Penicillin
+,,"Fatigue, Weakness",Anemia,Iron Deficiency,Iron Supplements
+,,"Anxiety, Rapid Heartbeat",Stress,Panic Disorder,Cognitive Therapy
+,,Shortness of breath,Obesity,Sleep Apnea,CPAP Machine
+,,"Skin Rash, Itching",Allergies,Dermatitis,Topical Steroids
+,,"Cough, Fever",Viral Infection,Respiratory Infection,"Antivirals, Rest"
+,,,,,
+,,"Joint Pain, Fatigue",Rheumatoid Arthritis,Arthritis,NSAIDs
+,,"Dizziness, Fatigue",Dehydration,Heat Exhaustion,"Hydration, Rest"
+,,"Headache, Sensitivity",Tension,Tension Headache,"Relaxation, NSAIDs"
+,,"Abdominal Pain, Bloating",Overeating,Indigestion,Antacids
+,,"Nausea, Cramps",Menstrual Cycle,Menstrual Cramps,Pain Relievers
+,,"Chest Pain, Shortness of breath",Heart Disease,Coronary Artery Disease,"Nitroglycerin,Aspirin"
+,,,,,
+,,"Fatigue, Difficulty breathing",Hypothyroidism,Thyroid Disorder,Levothyroxine
+,,,,,
+,,"Fever, Chills",Infection,Pneumonia,"Antibiotics, Rest"
+,,"Cough, Shortness of breath", COVID-19 Exposure,COVID-19,"Isolation, Fluids"
+,,"Itching, Redness",Allergies,Allergic Reaction,Antihistamine
+,,"Muscle Pain, Fatigue",Overexertion,Muscle Strain,"Rest, Pain Relievers"
+,,"Nausea, Vomiting",Food Poisoning,Gastroenteritis,Oral Rehydration
+,,"Headache, Blurred Vision",Eye Strain,Vision Fatigue,"Rest, Eye Exercises"
+,,"Stomach Pain, Diarrhea",Food Poisoning,Gastroenteritis,"Fluids, Bland Diet"
+,,"Back Pain, Numbness",Sciatica,Herniated Disc,"Pain Relievers, PT"
+,,"Fever, Sore Throat",Viral Infection,Tonsillitis,"Fluids, Rest"
+,,"Fatigue, Weakness",Chronic Fatigue Syndrome,Chronic Fatigue Syndrome,"Rest, Lifestyle"
+,,,,,
+,,"Anxiety, Palpitations",Stress,Anxiety Disorder,"Therapy, Medication"
+,,"Chest Pain, Shortness of breath",Physical Exertion,Muscle Overuse,"Rest, Stretching"
+,,,,,
+,,"Joint Pain, Swelling",Rheumatoid Arthritis,Arthritis,NSAIDs
+,,"Nausea, Dizziness",Motion Sickness,Motion Sickness,Dimenhydrinate
+,,"Fatigue, Weakness",Chronic Fatigue Syndrome,Chronic Fatigue Syndrome,"Rest, Lifestyle"
+,,,,,
+,,"Fever, Chills",Infection,Pneumonia,"Antibiotics, Rest"
+,,"Cough, Shortness of breath",COVID-19 Exposure,COVID-19,"Isolation, Fluids"
+,,"Itching, Redness",Allergies,Allergic Reaction,Antihistamine
+,,"Muscle Pain, Fatigue",Overexertion,Muscle Strain,"Rest, Pain Relievers"
+,,"Nausea, Vomiting",Food Poisoning,Gastroenteritis,Oral Rehydration
+,,"Headache, Blurred Vision",Eye Strain,Vision Fatigue,"Rest, Eye Exercises"
+,,"Stomach Pain, Diarrhea",Food Poisoning,Gastroenteritis,"Fluids, Bland Diet"
+,,"Back Pain, Numbness",Sciatica,Herniated Disc,"Pain Relievers, PT"
+,,"Fever, Sore Throat",Viral Infection,Tonsillitis,"Fluids, Rest"
+,,"Fatigue, Weakness",Chronic Fatigue Syndrome,Chronic Fatigue Syndrome,"Rest, Lifestyle"
+,,,,,
+,,"Anxiety, Palpitations",Stress,Anxiety Disorder,"Therapy, Medication"
+,,"Chest Pain, Shortness of breath",Physical Exertion,Muscle Overuse,"Rest, Stretching"
+,,,,,
+,,"Joint Pain, Swelling",Rheumatoid Arthritis,Arthritis,NSAIDs
+,,"Nausea, Dizziness",Motion Sickness,Motion Sickness,Dimenhydrinate
+,,"Fatigue, Weakness",Chronic Fatigue,Chronic Fatigue,"Rest, Lifestyle"
+,,,Syndrome,Syndrome,
+,,"Fever, Chills",Infection,Pneumonia,"Antibiotics, Rest"
+,,,,,
+,,"Sore Throat, Cough",Bacterial Infection,Strep Throat,Penicillin
+,,"Fatigue, Weakness",Anemia,Iron Deficiency,Iron Supplements
+,,"Anxiety, Rapid Heartbeat",Stress,Panic Disorder,Cognitive Therapy
+,,Shortness of breath,Obesity,Sleep Apnea,CPAP Machine
+,,"Skin Rash, Itching",Allergies,Dermatitis,Topical Steroids
+,,"Cough, Fever",Viral Infection,Respiratory,"Antivirals, Rest"
+,,,,Infection,
+,,"Joint Pain, Fatigue",Rheumatoid Arthritis,Arthritis,NSAIDs
+,,"Dizziness, Fatigue",Dehydration,Heat Exhaustion,"Hydration, Rest"
+,,"Headache, Sensitivity",Tension,Tension Headache,"Relaxation, NSAIDs"
+,,"Abdominal Pain, Bloating",Overeating,Indigestion,Antacids
+,,"Nausea, Cramps",Menstrual Cycle,Menstrual Cramps,Pain Relievers
+,,"Chest Pain, Shortness",Heart Disease,Coronary Artery,Nitroglycerin
+,,of breath,,Disease,Aspirin
+,,"Fatigue, Difficulty",Hypothyroidism,Thyroid Disorder,Levothyroxine
+,,eathing,,,
+,,"Fever, Chills",Infection,Pneumonia,"Antibiotics, Rest"
+,,"Cough, Shortness of breat",h COVID-19 Exposure,COVID-19,"Isolation, Fluids"
+,,"Itching, Redness",Allergies,Allergic Reaction,Antihistamine
+,,"Muscle Pain, Fatigue",Overexertion,Muscle Strain,"Rest, Pain Relievers"
+,,"Nausea, Vomiting",Food Poisoning,Gastroenteritis,Oral Rehydration
+,,"Headache, Blurred Vision",Eye Strain,Vision Fatigue,"Rest, Eye Exercises"
+,,"Stomach Pain, Diarrhea",Food Poisoning,Gastroenteritis,"Fluids, Bland Diet"
+,,"Back Pain, Numbness",Sciatica,Herniated Disc,"Pain Relievers, PT"
+,,"Fever, Sore Throat",Viral Infection,Tonsillitis,"Fluids, Rest"
+,,"Fatigue, Weakness",Chronic Fatigue,Chronic Fatigue,"Rest, Lifestyle"
+,,,Syndrome,Syndrome,
+,,"Anxiety, Palpitations",Stress,Anxiety Disorder,"Therapy, Medication"
+,,"Chest Pain, Shortness",Physical Exertion,Muscle Overuse,"Rest, Stretching"
+,,of breath,,,
+,,"Joint Pain, Swelling",Rheumatoid Arthritis,Arthritis,NSAIDs
+,,"Nausea, Dizziness",Motion Sickness,Motion Sickness,Dimenhydrinate
+,,"Fatigue, Weakness",Chronic Fatigue Syndrome,Chronic Fatigue Syndrome,"Rest, Lifestyle"
+,,,,,
+,,"Fever, Chills",Infection,Pneumonia,"Antibiotics, Rest"
+,,"Cough, Shortness of breath",COVID-19 Exposure,COVID-19,"Isolation, Fluids"
+,,"Itching, Redness",Allergies,Allergic Reaction,Antihistamine
+,,"Muscle Pain, Fatigue",Overexertion,Muscle Strain,"Rest, Pain Relievers"
+,,"Nausea, Vomiting",Food Poisoning,Gastroenteritis,Oral Rehydration
+,,"Headache, Blurred Vision",Eye Strain,Vision Fatigue,"Rest, Eye Exercises"
+,,"Stomach Pain, Diarrhea",Food Poisoning,Gastroenteritis,"Fluids, Bland Diet"
+,,"Back Pain, Numbness",Sciatica,Herniated Disc,"Pain Relievers, PT"
+,,"Fever, Sore Throat",Viral Infection,Tonsillitis,"Fluids, Rest"
+,,"Fatigue, Weakness",Chronic Fatigue Syndrome,Chronic Fatigue Syndrome,"Rest, Lifestyle"
+,,,,,
+,,"Anxiety, Palpitations",Stress,Anxiety Disorder,"Therapy, Medication"
+,,"Chest Pain, Shortness of breath",Physical Exertion,Muscle Overuse,"Rest, Stretching"
+,,,,,
+,,"Joint Pain, Swelling",Rheumatoid Arthritis,Arthritis,NSAIDs
+,,"Nausea, Dizziness",Motion Sickness,Motion Sickness,Dimenhydrinate
+,,"Fatigue, Weakness",Chronic FatigueSyndrome,Chronic Fatigue Syndrome,"Rest, Lifestyle"
+,,,,,
+,,"Fever, Chills",Infection,Pneumonia,"Antibiotics, Rest"
+,,"Sore Throat, Cough",Bacterial Infection ,Strep Throat     ,Penicillin
+,,"Fatigue, Weakness",Anemia              ,Iron Deficiency ,Iron Supplements
+,,"Anxiety, Rapid Heartbeat",Stress              ,Panic Disorder  ,Cognitive Therapy
+,,Shortness of breath,Obesity             ,Sleep Apnea     ,CPAP Machine
+,,"Skin Rash, Itching",Allergies           ,Dermatitis      ,Topical Steroids
+,,"Cough, Fever",Viral Infection     ,Respiratory     AntiInfection,"virals, Rest"
+,,,,,
+,,"Joint Pain, Fatigue",Rheumatoid Arthritis ,Arthritis     ,  NSAIDs
+,,"Dizziness, Fatigue",Dehydration         ,Heat Exhaustion Hydr,"ation, Rest"
+,,"Headache, Sensitivity",Tension             ,Tension Headache Rel,"axation, NSAIDs"
+,,"Abdominal Pain, Bloating",Overeating          ,Indigestion     Anta,cids
+,,"Nausea, Cramps",Menstrual Cycle    ,Menstrual Cramps Pai,n Relievers
+,,"Chest Pain, Shortnessof breath",Heart Disease       ,Coronary Artery Disease   ,"Nitroglycerin,Aspirin"
+,,,,      ,
+,,"Fatigue, Difficulty breathing",Hypothyroidism      ,Disease         , Levothyroxine
+,,,,,
+,,"Fever, Chills",Infection           ,Pheumonia      ," Antibiotics, Rest"
+,,"Cough, Shortness of breath",COVID-19 Exposure   ,COVID-19      ,"  Isolation, Fluids"
+,,"Itching, Redness",Allergies           ,Allergic Reaction An,tihistamine
+,,"Muscle Pain, Fatigue",Overexertion        ,Muscle Strain  ," Rest, Pain Relievers"
+,,"Nausea, Vomiting",Food Poisoning  ,Muscle Strain  ,Rehydration
+,,"Headache, Blurred Vision",Eye Strain          ,Muscle Strain  ,Eye Exercises
